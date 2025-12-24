@@ -1,0 +1,17 @@
+langchain==1.2.0
+langchain-core==1.2.5
+langchain-community==0.4.1
+langchain-text-splitters==1.1.0
+langchain-pinecone==0.2.13
+langchain-groq==1.1.1
+pinecone-client>=3.2.2,<5
+sentence-transformers==2.7.0
+transformers==4.40.0
+torch>=2.0.0
+groq==0.37.1
+python-dotenv==1.0.1
+pypdf==4.2.0
+unstructured==0.14.0
+tiktoken==0.7.0
+streamlit==1.33.0
+packaging==24.2
